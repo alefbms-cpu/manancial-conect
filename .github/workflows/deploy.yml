@@ -3,7 +3,7 @@ name: Publicar Manancial Connect
 on:
   push:
     branches:
-      - principal
+      - main
   workflow_dispatch:
 
 permissions:
